@@ -10,7 +10,7 @@ This project is split into a **Frontend** (React app) and a **Backend** (Node.js
 
 ---
 
-## 🛠️ Local Installation & Setup
+##  Local Installation & Setup
 
 Ensure you have [Node.js](https://nodejs.org/) installed on your machine.
 
@@ -30,7 +30,7 @@ npm install
 
 ---
 
-## 🚀 Running Locally (localhost)
+##  Running Locally (localhost)
 
 You can run both the Backend and Frontend simultaneously.
 
@@ -54,7 +54,7 @@ npm start
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 - `Backend/`: Express API server, Mongoose models, and mock database.
 - `Frontend/`: React single-page application using TailwindCSS and Material UI components.
