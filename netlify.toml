@@ -1,0 +1,9 @@
+[build]
+  base = "Frontend"
+  command = "CI= npm run build"  # 'CI=' lagane se warning errors nahi bante
+  publish = "build"              # Try "build" instead of "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

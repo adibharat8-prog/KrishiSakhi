@@ -1,0 +1,8 @@
+node_modules/
+.env
+build/
+dist/Backend/.env
+node_modules/
+.DS_Store
+mock_db.json
+Backend/mock_db.json
